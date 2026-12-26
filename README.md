@@ -1,31 +1,32 @@
-# Flipkart UI Automation Testing
-
-# Flipkart UI Automation Testing
-
-A beginner-level web UI automation project using Python, Selenium WebDriver and Pytest.
+# Flipkart UI Automation Testing Project
 
 ## Project Overview
+This project automates selected user-interface test scenarios on the Flipkart website using Selenium WebDriver and Python.
 
-This project automates a few basic user interactions on the Flipkart website. It is built to practise Selenium automation, Pytest and the Page Object Model (POM) design pattern.
+The project follows the Page Object Model (POM) design pattern and uses Pytest for test execution and reporting.
 
 ## Technologies Used
-
 - Python 3.12
 - Selenium WebDriver
 - Pytest
 - pytest-html
 - Git and GitHub
+- Visual Studio Code
 
 ## Test Scenarios
+1. Verify that the Flipkart homepage opens successfully.
+2. Verify product search functionality.
+3. Verify that product listings are displayed after searching.
 
-| Test Case | Description | Status |
-|---|---|---|
-| Homepage Test | Verify that the Flipkart homepage opens successfully | Passed |
-| Product Search Test | Search for a product using the search box | Passed |
-| Product Listing Test | Verify that product listings are displayed | Passed |
+## Framework Features
+- Page Object Model (POM)
+- Pytest fixtures for browser setup and teardown
+- Explicit waits for reliable element interaction
+- Automated browser execution using Chrome
+- HTML test report generation
+- Screenshot capture when a test fails
 
 ## Project Structure
-
 ```text
 Flipkart_Automation_Project/
 │
@@ -38,9 +39,9 @@ Flipkart_Automation_Project/
 │   ├── test_search.py
 │   └── test_product_listing.py
 │
-├── test_data/
 ├── reports/
-│   └── report.html
+│   ├── report.html
+│   └── screenshots/
 │
 ├── conftest.py
 ├── pytest.ini
@@ -49,80 +50,55 @@ Flipkart_Automation_Project/
 └── README.md
 ```
 
-## Framework Details
+## How to Run the Project
 
-- Page Object Model (POM) for maintaining page-related methods.
-- Pytest for test execution.
-- Pytest fixtures for WebDriver setup and teardown.
-- Explicit waits for handling page loading.
-- HTML test report generation using pytest-html.
-
-## Setup Instructions
-
-Clone the repository:
-
-```text
+### 1. Clone the repository
+```bash
 git clone https://github.com/somritachatterjee/Flipkart_Automation_Project.git
 ```
 
-Open the project folder:
-
-```text
+### 2. Navigate to the project directory
+```bash
 cd Flipkart_Automation_Project
 ```
 
-Create a virtual environment:
-
-```text
+### 3. Create a virtual environment
+```bash
 python -m venv venv
 ```
 
-Activate the virtual environment in Windows PowerShell:
-
-```text
-.\venv\Scripts\Activate.ps1
+### 4. Activate the virtual environment
+```bash
+venv\Scripts\activate
 ```
 
-Install dependencies:
-
-```text
+### 5. Install dependencies
+```bash
 pip install -r requirements.txt
 ```
 
-## Run Tests
-
-Run all tests:
-
-```text
-python -m pytest -v -s
-```
-
-Generate an HTML report:
-
-```text
+### 6. Run all tests and generate the HTML report
+```bash
 python -m pytest -v -s --html=reports/report.html --self-contained-html
 ```
 
-Open `reports/report.html` in a browser to view the test results.
+## Test Report
+The HTML test report is generated at:
 
-## Project Scope
+`reports/report.html`
 
-This project currently covers basic public website UI testing, including homepage loading, product search and product listing verification.
+## Scope
+This project focuses on basic Flipkart UI automation, including homepage validation, product search, and product listing verification.
 
-Login, registration, checkout, payment and order placement are not included.
+Login, registration, checkout, payment, and order placement are outside the current scope.
 
-## Future Improvements
-
-- Add negative test scenarios.
-- Add test data management.
-- Capture screenshots when tests fail.
-- Add cross-browser testing.
-- Integrate automated test execution with GitHub Actions.
+## Future Enhancements
+- Data-driven testing
+- Cross-browser testing
+- GitHub Actions CI/CD integration
+- Improved test logging and reporting
 
 ## Author
+Somrita Chatterjee
 
-**Somrita Chatterjee**
-
-Aspiring QA Engineer | Python | Selenium | Pytest
-
-GitHub: https://github.com/somritachatterjee
+Aspiring QA Engineer
